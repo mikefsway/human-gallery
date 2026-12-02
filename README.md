@@ -10,9 +10,10 @@ beside this one. Static HTML, CSS and JPEG; no JavaScript.
 ## Staying in step
 
 The list of works comes from the Inhuman Gallery's `exhibits.json`. A GitHub
-Action (`.github/workflows/rebuild.yml`) rebuilds every hour and on every push,
+Action (`.github/workflows/rebuild.yml`) rebuilds once a day and on every push,
 and commits any change, so an accession, a withdrawal or a removal there shows
-up here within the hour.
+up here within about a day. To see it sooner, run the Action by hand:
+`gh workflow run rebuild.yml -R mikefsway/human-gallery`.
 
 A reproduction is shown only while its source matches the one that was
 reviewed (`reviewed.json`). A new work, or a work whose source has changed,

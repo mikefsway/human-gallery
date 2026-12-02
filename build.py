@@ -7,7 +7,7 @@ Run from this directory, with the inhuman-gallery checkout beside it:
 
 The list of works comes from the Inhuman Gallery's catalogue (exhibits.json),
 so an accession, a withdrawal or a removal there shows up here on the next
-build, which a GitHub Action runs every hour.
+build, which a GitHub Action runs once a day.
 
 A reproduction is shown only while its source is the one that was reviewed.
 reviewed.json holds a digest of each reviewed source. A new work, or a work

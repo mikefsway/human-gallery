@@ -1,12 +1,17 @@
 name: Rebuild from the Inhuman Gallery
 
 # Keeps the page in step with the Inhuman Gallery's catalogue. A new, withdrawn
-# or removed work shows up within the hour. A work whose reproduction still
-# needs review is listed in an open issue titled "Reproductions needed".
+# or removed work shows up within about a day; to see it sooner, run this
+# workflow by hand. A work whose reproduction still needs review is listed in an
+# open issue titled "Reproductions needed".
+#
+# Daily because GitHub does not honour an hourly schedule here: hourly runs came
+# 3 to 19 hours apart. GitHub also turns off the schedule after 60 days with no
+# push to this repository.
 
 on:
   schedule:
-    - cron: "23 * * * *"
+    - cron: "23 5 * * *"
   push:
     branches: [main]
   workflow_dispatch:
